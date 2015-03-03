@@ -3,7 +3,6 @@ Welcome to the Desolation wiki!
 How inventories work.<br><br>
 `12:1;1:10;4:1`<br><br>
 Above is the default inventory. The inventories are separated by semicolons (;)<br><br>
-
 `12:1`<br>
 `1:10`<br>
 `4:1`<br><br>
